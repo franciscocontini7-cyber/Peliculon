@@ -1,6 +1,6 @@
 /* PELICULON PWA — versión de caché actualizada para publicar la nueva app */
 const CACHE_PREFIX = 'peliculon-pwa-v20261117-';
-const CACHE_NAME = CACHE_PREFIX + 'v7';
+const CACHE_NAME = CACHE_PREFIX + 'v9';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
 
 self.addEventListener('install', event => {
